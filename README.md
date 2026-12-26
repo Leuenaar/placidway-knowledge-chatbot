@@ -8,7 +8,7 @@
 | **Demo** | Offline for now and will return. It ran at pcw.leuenaar.my.id from 19 October 2026. |
 | **Stack** | TypeScript monorepo, Express API, React + Vite web app, Supabase (Postgres + pgvector), a local multilingual embedding model, Claude Haiku 5.5 for the language steps |
 | **Checks** | 379 automated tests, a real-model suite of 38 conversations (37 passed every automatic check, 1 soft flag, 0 failed), checks against the public URL |
-| **Built by** | Harva Heru, with AI-directed development (see [How this was built](#how-this-was-built)) |
+| **Built by** | Leuenaar (Harva Heru), with AI-directed development (see [How this was built](#how-this-was-built)) |
 
 Every factual answer carries links to the pages it came from. When the pages do not say, the bot says so and points to the free quote form.
 It does not give medical advice, does not book appointments, and does not invent prices.
@@ -412,6 +412,6 @@ Listed by how much they would matter in real use.
 
 ## How this was built
 
-This is AI-directed development. The owner (Harva Heru) set the goals, made the design decisions, reviewed the results and ran the tests on his own
+This is AI-directed development. The owner (Leuenaar, Harva Heru) set the goals, made the design decisions, reviewed the results and ran the tests on his own
 machine and server; the AI assistant (Claude) wrote the code and the documents under that direction. Every design step was proposed and approved
 before it was built, and every checkpoint was tested before it was handed over. Where something was not verified, this README says so.
