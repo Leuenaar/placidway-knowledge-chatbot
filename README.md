@@ -5,7 +5,7 @@
 | | |
 | --- | --- |
 | **Clinic covered** | ITC Immunity Therapy Center, Tijuana |
-| **Live demo** | https://pcw.leuenaar.my.id (running since 19 October 2026) |
+| **Demo** | Offline for now and will return. It ran at pcw.leuenaar.my.id from 19 October 2026. |
 | **Stack** | TypeScript monorepo, Express API, React + Vite web app, Supabase (Postgres + pgvector), a local multilingual embedding model, Claude Haiku 5.5 for the language steps |
 | **Checks** | 379 automated tests, a real-model suite of 38 conversations (37 passed every automatic check, 1 soft flag, 0 failed), checks against the public URL |
 | **Built by** | Harva Heru, with AI-directed development (see [How this was built](#how-this-was-built)) |
@@ -327,7 +327,7 @@ cards) are still English.
 
 ## Deployment
 
-The live site runs on one Ubuntu 22.04 VPS.
+The demo site ran on one Ubuntu 22.04 VPS. It is offline for now.
 
 | Piece | Setup |
 | --- | --- |
